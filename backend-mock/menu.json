@@ -1,0 +1,74 @@
+[
+    {
+        "id": 1,
+        "name": "Hot dog Prensado",
+        "priceInCents": 1500,
+        "optionals": ["Maionese", "Ervilha", "Batata Palha"]
+    },
+    {
+        "id": 2,
+        "name": "Hot dog Simples",
+        "priceInCents": 1000,
+        "optionals": ["Ketchup", "Mostarda", "Maionese", "Batata Palha"]
+    },
+    {
+        "id": 3,
+        "name": "Hot dog Completo",
+        "priceInCents": 1600,
+        "optionals": ["Vinagrete", "Milho", "Ervilha", "Purê de Batata", "Queijo Ralado", "Batata Palha"]
+    },
+    {
+        "id": 4,
+        "name": "Hot dog Duplo",
+        "priceInCents": 1800,
+        "optionals": ["Salsicha Extra", "Vinagrete", "Milho", "Ervilha", "Batata Palha"]
+    },
+    {
+        "id": 5,
+        "name": "Hot dog à Paulista",
+        "priceInCents": 1700,
+        "optionals": ["Purê de Batata", "Vinagrete", "Milho", "Batata Palha"]
+    },
+    {
+        "id": 6,
+        "name": "Hot dog de Frango com Catupiry",
+        "priceInCents": 2000,
+        "optionals": ["Catupiry Extra", "Milho", "Ervilha", "Batata Palha"]
+    },
+    {
+        "id": 7,
+        "name": "Hot dog com Cheddar e Bacon",
+        "priceInCents": 2200,
+        "optionals": ["Cheddar Extra", "Bacon Extra", "Cebola Crispy", "Batata Palha"]
+    },
+    {
+        "id": 8,
+        "name": "Hot dog Monstro da Casa",
+        "priceInCents": 2800,
+        "optionals": ["Salsicha Extra", "Bacon", "Calabresa", "Frango Desfiado", "Catupiry", "Cheddar", "Ovo de Codorna", "Batata Palha"]
+    },
+    {
+        "id": 9,
+        "name": "Batata Frita",
+        "priceInCents": 1200,
+        "optionals": ["Cheddar", "Bacon", "Catupiry"]
+    },
+    {
+        "id": 10,
+        "name": "Refrigerante Lata 350ml",
+        "priceInCents": 600,
+        "optionals": ["Gelo", "Limão"]
+    },
+    {
+        "id": 11,
+        "name": "Guaraná 2 Litros",
+        "priceInCents": 1400,
+        "optionals": []
+    },
+    {
+        "id": 12,
+        "name": "Água Mineral 500ml",
+        "priceInCents": 400,
+        "optionals": ["Com Gás"]
+    }
+]
